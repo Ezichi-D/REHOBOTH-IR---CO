@@ -1,0 +1,93 @@
+
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background-color: black;
+  color: white;
+  line-height: 1.6;
+}
+
+header {
+  background: url(B7.jpg) center/cover no-repeat;
+
+}
+
+.logo a {
+  text-decoration: none;
+  font-size: 20px;
+  margin-top: -10px;
+  margin-left: -15px;
+  color: white;
+  display: inline-block;
+  transition: transform 0.5s;
+}
+
+.logo a:hover {
+  color: wheat;
+  transform: translateY(-5px);
+}
+
+a {
+  text-decoration: none;
+  color: inherit;
+}
+
+/* NAVIGATION */
+.navbar {
+  padding: 15px 30px;
+  background-color
+}
+
+.nav-container {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.nav-links {
+  list-style: none;
+  display: flex;
+  margin-top: 30px;
+  gap: 25px;
+  margin-right: 100px;
+}
+
+.convo {
+    display: inline-block;
+  margin-top: -15px;
+  margin-right: -200px;
+  margin-left: 40px;
+  padding: 15px 40px;
+  background-color: wheat;
+  color: black;
+  font-weight: bold;
+  border-radius: 2px;
+  transition: 0.3s ease;
+}
+
+.open {
+  margin-top: -40px;
+  margin-right: -20px;
+}
+
+.nav-links li a {
+  color: unset;
+  font-weight: 600;
+}
+
+.nav-links li a:hover {
+  color: wheat;
+  transform: translateY(-5px);
+}
+
+.hero {
+  padding: 50px 200px;
+  font-size: 40px;
+  line-height: 70px;
+}
+
+.heros {
+  margin-top: -30px;
+  font-size: 20px;
+  line-height: 25px;
+}
