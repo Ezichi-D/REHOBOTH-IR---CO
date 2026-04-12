@@ -1,10 +1,11 @@
 
 body {
   margin: 0;
-  font-family: Arial, sans-serif;
-  background-color: black;
-  color: white;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background-color: #f8f7f3;
+  color: #121212;
   line-height: 1.6;
+  letter-spacing: -1px;
 }
 
 header {
@@ -16,14 +17,17 @@ header {
   text-decoration: none;
   font-size: 20px;
   margin-top: -10px;
-  margin-left: -15px;
-  color: white;
+  margin-left: -100px;
+  margin-right: 70px;
+  color: #121212;
+  letter-spacing: -1px;
+  word-spacing: -3px;
   display: inline-block;
   transition: transform 0.5s;
 }
 
 .logo a:hover {
-  color: wheat;
+  color: #c5a76d;
   transform: translateY(-5px);
 }
 
@@ -35,13 +39,13 @@ a {
 /* NAVIGATION */
 .navbar {
   padding: 15px 30px;
-  background-color
+
 }
 
 .nav-container {
-  display: flex;
-  justify-content: space-between;
-  align-items: center;
+  display: flex ;
+  align-items:center;
+  justify-content: center;
 }
 
 .nav-links {
@@ -58,12 +62,26 @@ a {
   margin-right: -200px;
   margin-left: 40px;
   padding: 15px 40px;
-  background-color: wheat;
-  color: black;
+  background-color: #c5a76d;
+  color: #f8f7f3;
   font-weight: bold;
   border-radius: 2px;
   transition: 0.3s ease;
 }
+
+.convo a {
+  color: #f8f7f3 !important;
+}
+
+.convo a:hover {
+  color: #121212 !important;
+  transition: 0.3s ease;
+}
+
+.exe {
+  color: #c5a76d;
+}
+
 
 .open {
   margin-top: -40px;
@@ -71,23 +89,108 @@ a {
 }
 
 .nav-links li a {
-  color: unset;
+  color: #121212;
   font-weight: 600;
 }
 
 .nav-links li a:hover {
-  color: wheat;
+  color: #c5a76d;
   transform: translateY(-5px);
 }
 
 .hero {
   padding: 50px 200px;
-  font-size: 40px;
+  letter-spacing: -4px;
+  margin-top: -20px;
+  font-size: 35px;
   line-height: 70px;
+  font-weight: bolder; 
 }
 
 .heros {
   margin-top: -30px;
   font-size: 20px;
   line-height: 25px;
+  letter-spacing: -1px;
+  color: #121212;
+  font-weight: bold;
+}
+.wp {
+  position: fixed;
+  bottom: 20px;
+  right: 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  z-index: 1000;
+  letter-spacing: normal;
+}
+
+/* WhatsApp button */
+.wap {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  background-color: rgb(37, 211, 102);
+  color: #fff;
+  padding: 10px 12px 13px;
+  border-radius: 30px;
+  font-size: 17px;
+  text-decoration: none;
+  transition: 0.3s ease;
+}
+
+.wap:hover {
+  transform: translateY(-3px);
+}
+
+/* Callback button */
+.cont {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  background-color: #c5a76d;
+  color: #121212;
+  padding: 10px 10px;
+  border-radius: 30px;
+  font-size: 17px;
+  text-decoration: none;
+  transition: 0.3s ease;
+}
+
+.cont:hover {
+  transform: translateY(-3px);
+}
+
+.book {
+   display: inline-block;
+  margin-top: -15px;
+  margin-left: 1px;
+  padding: 19px 40px;
+  font-size: 17px;
+  background-color: #c5a76d;
+  color: #f8f7f3;
+  font-weight: bold;
+  border-radius: 2px;
+  border-width: 0px;
+  transition: 0.3s ease;
+}
+.book a {
+  color: #f8f7f3 !important;
+}
+
+.book a:hover {
+  color: #121212 !important;
+  transition: 0.3s ease;
+}
+
+.exp {
+  font-size: 17px;
+  font-weight: bold;
+}
+.explore {
+  text-decoration: none;
+  font-weight: bold;
+  letter-spacing: -1px;
+  margin-left: 20px;
 }
