@@ -194,3 +194,185 @@ a {
   letter-spacing: -1px;
   margin-left: 20px;
 }
+
+main {
+  background-color: #f8f7f3;
+  padding: 0px 0px;
+}
+
+.wwd {
+  background-color: #f8f7f3;
+  margin-top: -20px;
+}
+.wwd h3 {
+  padding: 10px 10px;
+  margin-bottom: 10px;
+}
+
+.main {
+  padding: 100px 20px;
+  display: flex;
+  justify-content: center;
+}
+
+.main {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 90px;
+  max-width: 1200px;
+}
+
+.grid {
+  flex: 1 1 400px;
+  max-width: 500px;
+  border-radius: 20px;
+}
+
+.grid img {
+  width: 100%;
+}
+
+.maint {
+  flex: 1 1 400px;
+  margin-left: 30px;
+}
+
+.maint h1 {
+  font-size: 50px;
+  margin-bottom: 15px;
+  color: #121212;
+}
+
+.maint p {
+  font-size: 20px;
+}
+
+
+.container {
+  max-width: 1200px;
+  margin: auto;
+  padding: 120px 40px;
+  text-align: center;
+  background-color: #121212;
+}
+
+/* Top label */
+.tag {
+  color: #c5a76d;
+  letter-spacing: 3px;
+  font-size: 12px;
+  margin-bottom: 10px;
+}
+
+.tag-line {
+  width: 60px;
+  height: 1px;
+  background: #c5a76d;
+  margin: 0 auto 30px;
+}
+
+/* Heading */
+
+
+/* Subtitle */
+.subtitle {
+  color: #9a9a9a;
+  max-width: 700px;
+  margin: 0 auto 100px;
+  line-height: 1.7;
+}
+
+/* Timeline */
+.timeline {
+  position: relative;
+  display: flex;
+  justify-content: space-between;
+}
+
+/* Horizontal line */
+.line {
+  position: absolute;
+  top: 40px;
+  left: 0;
+  width: 100%;
+  height: 1.5px;
+  background: #c5a76d;
+}
+
+/* Each step */
+.step {
+  width: 22%;
+  text-align: left;
+  position: relative;
+}
+
+.tel {
+  color: #f8f7f3;
+  font-size: 50px;
+}
+
+/* Circles */
+.circle {
+  width: 70px;
+  height: 70px;
+  border: 2px solid #c5a76d;
+  border-radius: 50%;
+  color: #c5a76d;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-bottom: 25px;
+  font-size: 16px;
+}
+
+/* Titles */
+.step h3 {
+  font-size: 22px;
+  margin-bottom: 10px;
+  color: #f8f7f3;
+}
+
+/* Text */
+.step p {
+  color: #5b5f62;
+  font-size: 17px;
+  line-height: 1.6;
+}
+
+.timeline {
+  position: relative;
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+}
+
+/* LINE */
+.line {
+  position: absolute;
+  top: 35px; /* adjust this */
+  left: 0;
+  width: 100%;
+  height: 1.5px;
+  background: #c5a76d;
+  z-index: 0; /* send it behind */
+}
+
+/* EACH STEP */
+.step {
+  width: 22%;
+  position: relative;
+  z-index: 1; /* bring above the line */
+}
+
+/* CIRCLE */
+.circle {
+  width: 70px;
+  height: 70px;
+  border: 2px solid #c6a96b;
+  border-radius: 50%;
+  background: #121212; /* THIS is key */
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-bottom: 25px;
+}
